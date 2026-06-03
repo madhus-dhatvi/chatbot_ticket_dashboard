@@ -61,7 +61,14 @@ export default function TicketList() {
           <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">
             Consumer Support Tickets
           </h1>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4">
+            <button 
+              onClick={() => navigate("/vendor")}
+              className="text-sm font-semibold text-slate-600 hover:text-violet-600 px-3 py-1.5 rounded-md hover:bg-violet-50 transition-colors"
+            >
+              Switch to Vendor Dashboard
+            </button>
+            <span className="text-sm text-slate-400 font-medium hidden md:inline">|</span>
             <span className="text-sm text-slate-500 font-medium">Admin Dashboard</span>
           </div>
         </div>
